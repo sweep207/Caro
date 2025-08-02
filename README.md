@@ -55,9 +55,6 @@ open index.html
 Windows:
 start index.html
 
-> 2. Cách hoạt động
-Người chơi là X, AI là O
-
 AI sử dụng thuật toán minimax() để tìm nước đi tối ưu
 
 Trò chơi cập nhật trạng thái sau mỗi lượt đi
